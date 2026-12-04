@@ -86,6 +86,7 @@ Full write-ups (problem, approach and results; all data anonymized or synthetic)
 
 ### 🎓 Education & training
 
+- **MSc in Information Management**, NOVA IMS, Universidade NOVA de Lisboa (2027–2028, expected): applying for the 2027/28 intake, taking single courses from February 2027
 - **Bachelor's Degree in Engineering**, FACENS (2022–2026) · **Technical Degree in Business Intelligence and Administration**, ETEC (2020–2022)
 - **Microsoft Fabric Analytics Engineer (DP-600)**: exam scheduled for December 21, 2026
 - **IBM Data Engineering** – Professional Certificate course, IBM via Coursera (2026)
