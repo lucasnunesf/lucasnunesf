@@ -5,7 +5,7 @@
 I work where operations meet data: ERP systems, legacy databases and spreadsheets that nobody wants to reconcile by hand.
 I turn that into automated pipelines and dashboards people actually use. 3+ years at **Toyota**, **Bosch** and **AC Metais**, working daily in English with teams in Japan, Thailand and the United States.
 
-📍 EU citizen (no visa required), **based in Lisbon from February 2027** · [Download CV (PDF)](https://github.com/lucasnunesf/CV/raw/main/Lucas_Fernandes_Nunes_CV.pdf)
+📍 EU citizen (no visa required), **based in Lisbon from 31 January 2027** · [Download CV (PDF)](https://github.com/lucasnunesf/CV/raw/main/Lucas_Fernandes_Nunes_CV.pdf)
 
 ---
 
