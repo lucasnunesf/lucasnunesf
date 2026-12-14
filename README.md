@@ -27,7 +27,7 @@ I turn that into automated pipelines and dashboards people actually use. 3+ year
 
 ### 📈 Impact so far
 
-- **5 h 10 min → 8 min 38 s per order (up to 97% faster)**: automated PR/PO creation in SAP ERP with Python + VBA at **Toyota do Brasil**, selected as a **top 3 Toyota Business Practices project**
+- **5 h 10 min → 8 min 38 s per order (up to 97% faster)**: automated PR/PO creation in SAP ERP with Python + VBA at **Toyota do Brasil**, **1st place in the Toyota Business Practices (TBP) final presentation** to the board (December 2026)
 - **163 supplier files → 1 dashboard**: cost reduction tracking that replaced days of monthly manual work with one refresh
 - **30 spreadsheets → 1 Power BI view**: replaced a 30-spreadsheet reporting routine with a single report
 - **Weekly executive dashboards** for Engineering Change (ECI) tracking, fed by Python + SQL extractions from the legacy SIQ system
@@ -61,7 +61,7 @@ Every project is based on a real case and runs on synthetic data.
 | Project | What it does | Tech stack |
 |---|---|---|
 | [prototype-inventory-sql](https://github.com/lucasnunesf/prototype-inventory-sql) | QR code part tracking: form answers exported to Excel, loaded into SQL with Python and ready for Power BI. Shows where every part is and which parts are outside the site | Excel · Python · SQL · Power BI |
-| [sap-automation](https://github.com/lucasnunesf/sap-automation) | Creates requisitions and POs in SAP from 5 supplier formats: up to 97% faster, 5 h 10 min → 8 min 38 s per order (Toyota top 3 project) | Python · VBA · SAP GUI · Excel |
+| [sap-automation](https://github.com/lucasnunesf/sap-automation) | Creates requisitions and POs in SAP from 5 supplier formats: up to 97% faster, 5 h 10 min → 8 min 38 s per order (1st place, Toyota TBP 2026) | Python · VBA · SAP GUI · Excel |
 
 **Embedded**
 
